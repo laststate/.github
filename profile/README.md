@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/laststate.gif" alt="Last State" width="100%" />
+  <img src="https://raw.githubusercontent.com/laststate/.github/refs/heads/main/assets/laststate.gif" alt="Last State" width="100%" />
 
   <br />
 
