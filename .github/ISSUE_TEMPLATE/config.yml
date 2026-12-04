@@ -1,0 +1,9 @@
+# No blank issues; use templates. Security issues are NOT public.
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability (PRIVATE)
+    url: https://github.com/laststate/.github/blob/main/SECURITY.md
+    about: Do not open a public issue. Use security@laststate.io or GitHub Private Vulnerability Reporting.
+  - name: Security policy
+    url: https://github.com/laststate/.github/blob/main/SECURITY.md
+    about: Read the org-wide security policy.

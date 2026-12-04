@@ -1,0 +1,6 @@
+{
+  "name": "Secure minimal permissions",
+  "description": "read-all top-level, least-privilege per job, pinned checkout, persist-credentials=false.",
+  "iconName": "shield-check",
+  "categories": ["Security", "Continuous integration"]
+}

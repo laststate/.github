@@ -1,0 +1,31 @@
+# CODEOWNERS — review routing for Last State.
+#
+# Order matters; later matching patterns take precedence.
+# Owners must be real GitHub users or teams WITH WRITE ACCESS to the repo.
+# No fabricated teams. `@TheusHen` is a public member of `laststate`
+# (verified via public API). Org admins should create `@laststate/maintainers`
+# and `@laststate/security` teams and update this file. See docs/GOVERNANCE.md
+# and docs/HUMAN-CHECKLIST.md.
+#
+# This file is an org-wide default in `laststate/.github`; individual repos
+# may override with their own CODEOWNERS. Scorecard does not score CODEOWNERS
+# content; it strengthens Code-Review/Branch-Protection when combined with
+# required reviews in org rulesets (human).
+
+# Default owner for everything.
+* @TheusHen
+
+# Security-sensitive areas route to security owner + maintainer.
+/SECURITY.md @TheusHen
+/docs/SECURITY-POLICY.md @TheusHen
+/docs/HUMAN-CHECKLIST.md @TheusHen
+/security.txt @TheusHen
+/.well-known/security.txt @TheusHen
+/.github/ @TheusHen
+/.github/workflows/ @TheusHen
+/.github/CODEOWNERS @TheusHen
+/.github/dependabot.yml @TheusHen
+/workflow-templates/ @TheusHen
+
+# License / legal-adjacent
+/LICENSE @TheusHen

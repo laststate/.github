@@ -1,0 +1,7 @@
+Contact: mailto:security@laststate.io
+Contact: https://github.com/laststate/REPO/security/advisories/new
+Expires: 2027-12-03T00:00:00Z
+Preferred-Languages: en
+Policy: https://github.com/laststate/REPO/blob/main/SECURITY.md
+Canonical: https://laststate.io/.well-known/security.txt
+# Replace REPO. `Canonical` assumes served at laststate.io; verify DNS/site. `security@laststate.io` requires MX on laststate.io.

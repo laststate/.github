@@ -1,0 +1,6 @@
+{
+  "name": "SBOM + SLSA provenance",
+  "description": "Pinned SBOM (SPDX) + actions/attest-sbom + actions/attest-build-provenance, minimal permissions.",
+  "iconName": "package",
+  "categories": ["Security", "Packaging"]
+}

@@ -1,0 +1,21 @@
+# Minimal-permissions template. Top-level read-only; escalate per job only.
+name: Secure minimal permissions
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions: read-all # or {} ; then grant per job. Never write-all.
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build
+        run: echo "replace with your build; do not interpolate untrusted input"

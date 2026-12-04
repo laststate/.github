@@ -213,6 +213,18 @@ Last State is an early-stage open-source project under active development. APIs,
 
 The immediate focus is narrow by design: prove dependable crash capture on Cortex-M, then expand one architecture, transport, and operating environment at a time.
 
+## Security
+
+Last State treats security as core to reliable observability. Org-wide security
+policy is `laststate/.github` → `SECURITY.md` (applies to repos without their
+own). **Do not** open public issues for vulnerabilities. Report privately to
+`security@laststate.io` or use GitHub Private Vulnerability Reporting on the
+affected repo. Machine-readable: `security.txt` / `.well-known/security.txt`
+(RFC 9116). CI hardening: pinned-by-SHA actions, least-privilege `permissions`,
+CodeQL, OpenSSF Scorecard, Dependabot, SBOM + SLSA provenance; org rulesets,
+2FA, secret scanning + push protection are org-admin actions. See
+`docs/HUMAN-CHECKLIST.md`. No secrets are stored in this profile.
+
 ## Contributing
 
 We are interested in engineers and researchers working with:
