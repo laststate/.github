@@ -1,0 +1,5 @@
+# Copy to <repo>/.github/CODEOWNERS (or repo root). Use real users/teams with write access.
+* @laststate/maintainers
+/.github/ @laststate/security
+/SECURITY.md @laststate/security
+# NOTE: verify @laststate/maintainers and @laststate/security teams exist (org admin).

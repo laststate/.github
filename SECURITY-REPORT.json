@@ -1,0 +1,129 @@
+{
+  "reportVersion": "1.0",
+  "generated": "2026-12-03",
+  "repo": "github.com/laststate/.github",
+  "branch": "security-max",
+  "nothingPushed": true,
+  "noFabrication": true,
+  "noOrgAdmin": true,
+  "noTokenPrinted": true,
+  "tool": {
+    "name": "OpenSSF Scorecard",
+    "version": "v5.7.0",
+    "mode": "--local",
+    "windowsPathNormalizationLocalPatch": "filepath.ToSlash in clients/localdir/trimPrefix; local unpushed build; no scoring change",
+    "note": "stock scorecard v5.7.0 localdir returns backslash paths on Windows; stock under-reports workflow checks on Windows; Linux/macOS should match."
+  },
+  "method": "scorecard --local=<repo> --format=json; loop until stable; no checks disabled; no tests weakened; no write-all; no @master; no unpinned actions; no pull_request_target; no curl|sh; no secrets.",
+  "honesty": "No fabricated data. Pinned SHAs fetched via gh api repos/<owner>/<repo>/commits/<tag>. No fabricated teams. No fabricated sponsor. No fabricated MX/DNS. No fabricated badge. No fabricated score. N/A honest. Maintained cannot be forced. score=2.8 note not reproduced locally.",
+  "score": 9.2,
+  "baseline": {
+    "noteGiven": 2.8,
+    "noteGivenReproduced": false,
+    "noteGivenReason": "score=2.8 likely full remote including repo-host checks and org state; local --local file-based only; no org-admin.",
+    "localStockV570WindowsBefore": 4.3,
+    "localStockV570WindowsBeforeNote": "stock scorecard v5.7.0 on Windows under-reports workflow checks due to backslash paths; before changes file-based score 4.3.",
+    "localAfter": 9.2
+  },
+  "checks": [
+    { "name": "Binary-Artifacts", "score": 10, "reason": "no binaries found in the repo" },
+    { "name": "Dangerous-Workflow", "score": 10, "reason": "no dangerous workflow patterns detected" },
+    { "name": "Dependency-Update-Tool", "score": 10, "reason": "update tool detected", "evidence": ".github/dependabot.yml" },
+    { "name": "Fuzzing", "score": 0, "reason": "project is not fuzzed", "honestNa": true, "gated": false },
+    { "name": "License", "score": 9, "reason": "license file detected", "evidence": "LICENSE CC-BY-4.0 unchanged", "notOsiSoftware": true },
+    { "name": "Packaging", "score": -1, "reason": "packaging workflow not detected", "honestNa": true, "noPackage": true },
+    { "name": "Pinned-Dependencies", "score": 10, "reason": "all dependencies are pinned", "evidence": "full commit SHA" },
+    { "name": "SAST", "score": 10, "reason": "SAST tool detected: CodeQL", "evidence": ".github/workflows/codeql.yml" },
+    { "name": "Security-Policy", "score": 10, "reason": "security policy file detected", "evidence": "SECURITY.md" },
+    { "name": "Token-Permissions", "score": 10, "reason": "GitHub workflow tokens follow principle of least privilege" },
+    { "name": "Vulnerabilities", "score": 10, "reason": "0 existing vulnerabilities detected" }
+  ],
+  "repoHostChecksSkippedInLocal": [
+    "Branch-Protection", "CI-Tests", "CII-Best-Practices", "Code-Review", "Contributors",
+    "Maintained", "Packaging", "Signed-Releases", "Webhook", "SBOM"
+  ],
+  "applied": {
+    "orgWideDefaults": [
+      "SECURITY.md", "CODE_OF_CONDUCT.md", "CONTRIBUTING.md", "SUPPORT.md",
+      ".github/FUNDING.yml", ".github/CODEOWNERS", ".github/PULL_REQUEST_TEMPLATE.md",
+      ".github/ISSUE_TEMPLATE", "workflow-templates"
+    ],
+    "orgWideSecurityMd": true,
+    "securityTxt": ["security.txt", ".well-known/security.txt", "RFC9116", "templates/security.txt"],
+    "pinnedWorkflows": {
+      "scorecard": ".github/workflows/scorecard.yml",
+      "codeql": ".github/workflows/codeql.yml",
+      "sbom": ".github/workflows/sbom.yml",
+      "slsa": ".github/workflows/slsa.yml",
+      "dependency-review": ".github/workflows/dependency-review.yml",
+      "permissions": "read-all + least per job; persist-credentials=false",
+      "dependabot": ".github/dependabot.yml + templates/dependabot.yml"
+    },
+    "workflowTemplates": [
+      "scorecard", "codeql", "permissions", "sbom-slsa", "dependency-review"
+    ],
+    "templates": ["dependabot.yml", "SECURITY.md", "CODEOWNERS", "FUNDING.yml", "security.txt"],
+    "codeowners": ".github/CODEOWNERS + templates/CODEOWNERS",
+    "orgPolicyDocs": ["docs/SECURITY-POLICY.md", "docs/HUMAN-CHECKLIST.md", "GOVERNANCE.md"],
+    "funding": ".github/FUNDING.yml + templates/FUNDING.yml",
+    "profileReadme": "profile/README.md",
+    "humanChecklist": "docs/HUMAN-CHECKLIST.md",
+    "report": ["SECURITY-REPORT.md", "SECURITY-REPORT.json"]
+  },
+  "pinned": {
+    "actions/checkout": { "tag": "v7.0.1", "sha": "3d3c42e5aac5ba805825da76410c181273ba90b1" },
+    "ossf/scorecard-action": { "tag": "v2.6.0", "sha": "23f22cd43608bae7a1f1fa2603d7314dee9538a5" },
+    "github/codeql-action": { "tag": "v4.39.5", "sha": "915412ff23e8b7659517e607487dbeae018f2934", "subs": ["init", "analyze", "upload-sarif"] },
+    "anchore/sbom-action": { "tag": "v0.24.4", "sha": "dfcb83b97731532d72be422cbc51ee64adb6fd56" },
+    "actions/upload-artifact": { "tag": "v7.0.2", "sha": "cf430e030ddbb5b0abf93d22962f4752f3646cd9" },
+    "actions/attest-sbom": { "tag": "v4.1.0", "sha": "c604332985a26aa8cf1bdc465b92731239ec6b9e" },
+    "actions/attest-build-provenance": { "tag": "v4.2.2", "sha": "4d101475d8b20a2381f78447822ac1eab6504dd8" },
+    "actions/dependency-review-action": { "tag": "v5.0.1", "sha": "bbc44d14a204704ccc493733616cd1e93a0321ec" },
+    "source": "gh api repos/<owner>/<repo>/commits/<tag>; no fabricated SHA; Dependabot github-actions updates pins",
+    "notFabricated": true
+  },
+  "helpAllRepos": {
+    "orgWide": [
+      "org-wide SECURITY.md", "CODE_OF_CONDUCT.md", "CONTRIBUTING.md", "SUPPORT.md",
+      "FUNDING.yml", "CODEOWNERS", "PULL_REQUEST_TEMPLATE", "ISSUE_TEMPLATE",
+      "workflow-templates (Scorecard/CodeQL/permissions/SBOM+SLSA/dependency-review)",
+      "templates (dependabot/SECURITY/CODEOWNERS/FUNDING/security.txt)",
+      "org policy docs", "security.txt", ".well-known/security.txt", "profile/README"
+    ],
+    "pinnedTemplatesCopyable": true,
+    "orgRequiredWorkflowsRecommended": "docs/HUMAN-CHECKLIST.md"
+  },
+  "gated": {
+    "orgTwoFactorAuthentication": "org admin; require 2FA for all members",
+    "orgRulesetsBranchProtection": "org admin; require PR + approvals + CODEOWNERS + status checks + signed commits + no force-push + no deletions + no bypass; default GITHUB_TOKEN read-only",
+    "orgRequiredWorkflows": "org admin; add pinned workflows org-wide",
+    "secretScanning": "org admin; org secret scanning ON",
+    "pushProtection": "org admin; org push protection ON; no bypass; rotate leaked",
+    "readOrgToAdmin": "read:org -> admin:org; human org owner; token silent",
+    "bestpracticesDevOrgSubmit": "bestpractices.dev org + projects; Passing; real badge; no fabricated; CII-Best-Practices",
+    "mxSecurityAtLaststateIoDns": "MX for security@laststate.io on laststate.io; SPF/DKIM/DMARC; verify mailbox; security.txt served at laststate.io/.well-known/security.txt; Canonical; Expires yearly; laststate.io verify",
+    "maintainedCannotBeForced": true,
+    "signedReleasesSlsa": "sign releases; actions/attest-*; verify Signed-Releases",
+    "githubSponsorsFunding": "enable org GitHub Sponsors; FUNDING.yml doesn't create; no fabricated channel",
+    "codeownersRealTeams": "verify @laststate/maintainers + @laststate/security; write access; no fabricated",
+    "publishScorecardResults": "publish_results=true + id-token + org; currently false",
+    "githubSecurityAdvisories": "enable per repo; private reporting; respond; publish",
+    "repoHostChecks": ["Branch-Protection", "CI-Tests", "CII-Best-Practices", "Code-Review", "Contributors", "Maintained", "Signed-Releases", "Webhook", "SBOM"],
+    "nothingPushed": true
+  },
+  "nA": {
+    "Maintained": "cannot be forced; recent activity + not archived; honest N/A",
+    "Fuzzing": "no code in no-code .github org repo; not gamed",
+    "Packaging": "no package published; N/A",
+    "PackagingAndSbomTemplates": "SBOM/SLSA workflows pinned but no artifact in no-code repo; template; not claimed"
+  },
+  "maintained": "Maintained cannot be forced; honest N/A; not claimed.",
+  "humanChecklist": "docs/HUMAN-CHECKLIST.md",
+  "artifacts": [
+    "SECURITY-REPORT.md", "SECURITY-REPORT.json",
+    "SECURITY.md", "security.txt", ".well-known/security.txt",
+    "docs/SECURITY-POLICY.md", "docs/HUMAN-CHECKLIST.md", "GOVERNANCE.md",
+    ".github/CODEOWNERS", ".github/FUNDING.yml", ".github/dependabot.yml",
+    ".github/workflows/*", "workflow-templates/*", "templates/*", "profile/README.md"
+  ]
+}

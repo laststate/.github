@@ -1,0 +1,6 @@
+{
+  "name": "OpenSSF Scorecard",
+  "description": "Pinned ossf/scorecard-action, least-privilege permissions, no secrets.",
+  "iconName": "shield",
+  "categories": ["Security", "Continuous integration"]
+}

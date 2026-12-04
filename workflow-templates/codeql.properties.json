@@ -1,0 +1,6 @@
+{
+  "name": "CodeQL",
+  "description": "Pinned github/codeql-action SAST, least-privilege permissions.",
+  "iconName": "codescan",
+  "categories": ["Security", "Continuous integration"]
+}

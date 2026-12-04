@@ -1,0 +1,6 @@
+Contact: mailto:security@laststate.io
+Contact: https://github.com/laststate/.github/security/advisories/new
+Expires: 2027-12-03T00:00:00Z
+Preferred-Languages: en
+Policy: https://github.com/laststate/.github/blob/main/SECURITY.md
+Canonical: https://raw.githubusercontent.com/laststate/.github/main/.well-known/security.txt

@@ -1,0 +1,6 @@
+{
+  "name": "Dependency review",
+  "description": "Pinned actions/dependency-review-action, fail-on-severity=high, minimal permissions.",
+  "iconName": "shield",
+  "categories": ["Security"]
+}

@@ -1,0 +1,6 @@
+# GitHub Funding.
+# Enables the org funding display. This file does NOT create a sponsor account.
+# Org admin must enable GitHub Sponsors for `laststate` and verify payout
+# details before publishing. No other funding channel is asserted here.
+# See docs/HUMAN-CHECKLIST.md. Keep secrets out.
+github: [laststate]

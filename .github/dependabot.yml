@@ -1,0 +1,23 @@
+# Dependabot. Satisfies Scorecard Dependency-Update-Tool.
+# `github-actions` keeps our pinned-by-SHA workflows updated to new pinned SHAs.
+# No package ecosystem is listed for this no-code `.github` repo; add per-repo
+# ecosystems (npm, pip, gomod, docker, terraform, cargo, ...) in each repo or
+# via org defaults. See templates/dependabot.yml.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 10
+    commit-message:
+      prefix: "ci"
+    labels:
+      - "dependencies"
+      - "github-actions"
+    # Group action updates to reduce noise; still updates SHAs.
+    groups:
+      actions:
+        patterns:
+          - "*"
